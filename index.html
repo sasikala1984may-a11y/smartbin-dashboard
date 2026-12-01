@@ -149,19 +149,19 @@
     <!-- ==================== MAIN DASHBOARD GRID ==================== -->
     <main class="dashboard-grid">
 
-      <!-- ==================== CARD 1: WET BIN ==================== -->
+      <!-- ==================== CARD 1: WET BIN (HEADING SWAPPED TO DRY) ==================== -->
       <section class="dashboard-card bin-card wet-card glass-card" aria-labelledby="wet-card-title">
         <div class="card-header">
           <div class="card-title-group">
-            <div class="card-badge-icon wet-icon-glow" aria-hidden="true">
-              <!-- Water droplet icon -->
+            <div class="card-badge-icon dry-icon-glow" aria-hidden="true">
+              <!-- Recycle / inorganic box icon -->
               <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
               </svg>
             </div>
             <div>
-              <h2 id="wet-card-title" class="card-title">WET COMPARTMENT</h2>
-              <span class="card-category-desc">Organic • Food Waste • Liquids</span>
+              <h2 id="wet-card-title" class="card-title" style="color: var(--dry-primary);">DRY COMPARTMENT</h2>
+              <span class="card-category-desc">Paper • Plastic • Cans • Recyclables</span>
             </div>
           </div>
           <div id="wet-status-badge" class="status-badge badge-not-full">
@@ -227,7 +227,7 @@
                   <svg id="wet-threshold-icon" viewBox="0 0 20 20" width="16" height="16" fill="currentColor">
                     <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
                   </svg>
-                  <span id="wet-threshold-label">Normal Level (&lt; 90%)</span>
+                  <span id="wet-threshold-label">Normal Level (< 90%)</span>
                 </div>
               </div>
             </div>
@@ -240,19 +240,19 @@
         </div>
       </section>
 
-      <!-- ==================== CARD 2: DRY BIN ==================== -->
+      <!-- ==================== CARD 2: DRY BIN (HEADING SWAPPED TO WET) ==================== -->
       <section class="dashboard-card bin-card dry-card glass-card" aria-labelledby="dry-card-title">
         <div class="card-header">
           <div class="card-title-group">
-            <div class="card-badge-icon dry-icon-glow" aria-hidden="true">
-              <!-- Recycle / inorganic box icon -->
+            <div class="card-badge-icon wet-icon-glow" aria-hidden="true">
+              <!-- Water droplet icon -->
               <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z" />
               </svg>
             </div>
             <div>
-              <h2 id="dry-card-title" class="card-title">DRY COMPARTMENT</h2>
-              <span class="card-category-desc">Paper • Plastic • Cans • Recyclables</span>
+              <h2 id="dry-card-title" class="card-title" style="color: var(--wet-primary);">WET COMPARTMENT</h2>
+              <span class="card-category-desc">Organic • Food Waste • Liquids</span>
             </div>
           </div>
           <div id="dry-status-badge" class="status-badge badge-not-full">
@@ -318,7 +318,7 @@
                   <svg id="dry-threshold-icon" viewBox="0 0 20 20" width="16" height="16" fill="currentColor">
                     <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
                   </svg>
-                  <span id="dry-threshold-label">Normal Level (&lt; 90%)</span>
+                  <span id="dry-threshold-label">Normal Level (< 90%)</span>
                 </div>
               </div>
             </div>
@@ -516,7 +516,7 @@
             </div>
             <div>
               <h2 id="controls-card-title" class="card-title">MANUAL CHUTE OVERRIDE</h2>
-              <span class="card-category-desc">Direct Actuator Control (Commands 'W' &amp; 'D')</span>
+              <span class="card-category-desc">Direct Actuator Control (Commands 'W' & 'D')</span>
             </div>
           </div>
           <span class="shortcut-tip">Hotkeys: [W] / [D]</span>
@@ -532,7 +532,7 @@
             </div>
             <div class="chute-btn-text">
               <strong class="btn-main-label">Open Wet Door</strong>
-              <span class="btn-sub-label">Sends BLE Command &quot;W&quot;</span>
+              <span class="btn-sub-label">Sends BLE Command "W"</span>
             </div>
             <kbd class="key-badge">W</kbd>
           </button>
@@ -546,7 +546,7 @@
             </div>
             <div class="chute-btn-text">
               <strong class="btn-main-label">Open Dry Door</strong>
-              <span class="btn-sub-label">Sends BLE Command &quot;D&quot;</span>
+              <span class="btn-sub-label">Sends BLE Command "D"</span>
             </div>
             <kbd class="key-badge">D</kbd>
           </button>
@@ -603,7 +603,7 @@
     <footer class="app-footer">
       <div class="footer-content">
         <p><strong>Smart Waste Monitor</strong> • BLE Nordic UART Service (UUID: <code>6e400001-b5a3-f393-e0a9-e50e24dcca9e</code>)</p>
-        <p class="footer-subtext">Designed for dual-compartment IoT segregation • Accessible &amp; responsive PWA</p>
+        <p class="footer-subtext">Designed for dual-compartment IoT segregation • Accessible & responsive PWA</p>
       </div>
     </footer>
   </div>
